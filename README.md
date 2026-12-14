@@ -24,11 +24,13 @@ GPS STORE TERMINAL
         GPS Store Clear Timer
 
 Commands:
+
 Menu:
  - Up
  - Down
  - Select
  - Back
+   
 Transaction:
  - Buy
 
