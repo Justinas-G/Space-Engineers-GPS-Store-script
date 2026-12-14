@@ -23,15 +23,15 @@ GPS STORE TERMINAL
     Timer:
         GPS Store Clear Timer
 
- Commands:
-    Menu:
+Commands:
+Menu:
  - Up
  - Down
  - Select
  - Back
-    Transaction:
+Transaction:
  - Buy
-    Debug:
+Debug:
  - Refresh - Redraw current menu
  - Reload - Re-read Custom Data and rebuild menu
 
