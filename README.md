@@ -25,15 +25,15 @@ GPS STORE TERMINAL
 
  Commands:
     Menu:
-        Up
-        Down
-        Select
-        Back
+ - Up
+ - Down
+ - Select
+ - Back
     Transaction:
-     Buy
+ - Buy
     Debug:
-        Refresh - Redraw current menu
-        Reload - Re-read Custom Data and rebuild menu
+ - Refresh - Redraw current menu
+ - Reload - Re-read Custom Data and rebuild menu
 
  Custom Data setup (GPS library):
 
