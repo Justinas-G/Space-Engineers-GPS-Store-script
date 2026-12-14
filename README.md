@@ -14,12 +14,15 @@ GPS STORE TERMINAL
  - Physical Space credit transactions
 
  Block names:
+ 
     Containers:
         [Player Wallet]
         [LCD bank]
+        
     LCDs:
         GPS Store Menu
         GPS Store Output
+        
     Timer:
         GPS Store Clear Timer
 
