@@ -30,7 +30,7 @@ GPS STORE TERMINAL
         Select
         Back
     Transaction:
-        Buy
+     Buy
     Debug:
         Refresh - Redraw current menu
         Reload - Re-read Custom Data and rebuild menu
