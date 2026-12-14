@@ -31,6 +31,7 @@ Menu:
  - Back
 Transaction:
  - Buy
+
 Debug:
  - Refresh - Redraw current menu
  - Reload - Re-read Custom Data and rebuild menu
