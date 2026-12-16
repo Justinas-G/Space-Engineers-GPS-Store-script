@@ -26,7 +26,7 @@ for: Star Wars - Stories of the Galaxy server
     Timer:
         GPS Store Clear Timer
 
-Commands:
+#### Commands:
 
 Menu:
  - Up
@@ -41,7 +41,7 @@ Debug:
  - Refresh - Redraw current menu
  - Reload - Re-read Custom Data and rebuild menu
 
- Custom Data setup (GPS library):
+#### Custom Data setup (GPS library):
 
     MenuLCD=GPS Store Menu:0
     OutputLCD=GPS Store Output:0
