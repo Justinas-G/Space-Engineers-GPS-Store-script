@@ -1,5 +1,5 @@
 GPS STORE TERMINAL
- Space Engineers Programmable Block Script
+  Space Engineers Programmable Block Script
  by: Chamberpot 
  for: Star Wars - Stories of the Galaxy server
 
